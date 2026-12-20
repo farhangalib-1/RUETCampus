@@ -21,3 +21,17 @@ body{background:#07111f;color:var(--text)}
 .hero h1 em{color:#93c5fd}.hero .primary,.next-btn,.composer button{background:#60a5fa;border-color:#60a5fa;color:#061326}.hero .primary:hover{background:#93c5fd}.hero .under-button b,.feature-icon,.campus-note span,.radar b,.ellipsis{color:#93c5fd}.feature-row{background:#0b192a;border-color:#203751}.feature-row>div{border-color:#203751}.chat-wrap{background:#0b1727;border-color:#203751}.chat-top,.composer{border-color:#203751}.composer input{background:#0c2035;border-color:#294764}.composer input:focus{border-color:#60a5fa}.bubble{background:#142b43}.mine .bubble{background:#60a5fa;color:#061326}.radar i{border-color:#60a5fa55}.secondary,.end-btn{border-color:#35516d}.end-btn{color:#fca5a5;border-color:#75424b}
 .moderation-banner{width:min(760px,100%);margin:20px auto 0;padding:13px 15px;border:1px solid #315b83;background:#102b47;color:#dceeff;border-radius:10px;display:flex;gap:11px;align-items:center;font-size:12px;line-height:1.5}.moderation-banner>span{color:#93c5fd;font-size:18px}.moderation-banner>div{flex:1}.moderation-banner button{border:0;background:transparent;color:inherit;font-size:20px;cursor:pointer}.moderation-banner.danger{background:#351923;border-color:#874354;color:#ffe2e7}.hero-safety{max-width:490px;margin:18px auto 0;color:#d3e5f8;font-size:11px;line-height:1.6}.safety{max-width:650px;margin:0 auto 15px;padding:0 18px;line-height:1.6;color:#a9c0d8}.blocked-card{color:#f3f7ff}.blocked-symbol{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#4b1e2a;color:#fecdd3;font-size:34px;font-weight:800;margin-bottom:25px}.policy-small{max-width:460px;font-size:12px;line-height:1.7;color:#91a9c2}
 @media(max-width:650px){.hero-safety{font-size:10px}.moderation-banner{font-size:11px}.safety{font-size:9px}}
+.footer-credit {
+  display: block;
+  text-align: center;
+
+  font-family: "Courier New", monospace;
+  font-size: 11px;
+  font-weight: 400;
+
+  letter-spacing: 2px;
+  line-height: 1.8;
+
+  color: #8b949e;
+  text-transform: uppercase;
+}
